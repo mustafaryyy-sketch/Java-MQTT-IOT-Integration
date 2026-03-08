@@ -1,4 +1,4 @@
-package br.com.daniel.mqtt;
+package br.com.iot.mqtt;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;

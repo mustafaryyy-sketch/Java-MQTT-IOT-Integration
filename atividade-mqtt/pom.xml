@@ -3,7 +3,7 @@
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
-  <groupId>br.com.daniel.mqtt</groupId>
+  <groupId>br.com.iot.mqtt</groupId>
   <artifactId>atividade-mqtt</artifactId>
   <version>1.0.0</version>
 
@@ -90,7 +90,7 @@
             <artifactId>exec-maven-plugin</artifactId>
             <version>3.1.0</version>
             <configuration>
-              <mainClass>br.com.daniel.mqtt.Publisher</mainClass>
+              <mainClass>br.com.iot.mqtt.Publisher</mainClass>
             </configuration>
           </plugin>
         </plugins>
@@ -106,7 +106,7 @@
             <artifactId>exec-maven-plugin</artifactId>
             <version>3.1.0</version>
             <configuration>
-              <mainClass>br.com.daniel.mqtt.Subscriber</mainClass>
+              <mainClass>br.com.iot.mqtt.Subscriber</mainClass>
             </configuration>
           </plugin>
         </plugins>

@@ -1,4 +1,4 @@
-package br.com.daniel.mqtt;
+package br.com.iot.mqtt;
 
 import io.github.cdimascio.dotenv.Dotenv;
 import org.eclipse.paho.client.mqttv3.IMqttDeliveryToken;
