@@ -1,0 +1,14 @@
+# Arquivos de credenciais
+.env
+
+# Arquivos compilados pelo Maven
+target/
+*.jar
+
+# Arquivos da IDE
+.vscode/
+.settings/
+.classpath
+.project
+.idea/
+*.iml
