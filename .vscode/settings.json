@@ -3,7 +3,7 @@
     "java.configuration.runtimes": [
         {
             "name": "JavaSE-25",
-            "path": "C:\\Users\\Daniel\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot",
+            "path": "C:\\Users\\seu_user\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot",
             "default": true
         }
     ]
